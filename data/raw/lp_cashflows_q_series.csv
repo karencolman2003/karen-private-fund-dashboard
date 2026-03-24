@@ -1,0 +1,133 @@
+Fund Name,InvestorName,Investor ID,Txn Date,Txn Type,Amount,Quarter,Commitment,Notes,transaction_date,transaction_type,fund_name,investor_name,investor_id,txn_amount,commitment_amt
+NorthBridge Capital Partners IV,Keystone State Pension,INV-100,2023-06-30,Contrib.,"$-460,800.00",2023Q2,"5,760,000",auto-generated synthetic report row,,,,,,,
+NorthBridge Capital Partners IV,Keystone State Pension,INV-100,,,0,2023Q2,"5,760,000.00",auto-generated synthetic report row,06/30/2023,Dist.,,,,,
+NorthBridge Capital Partners IV,Keystone State Pension,INV-100,2023/06/30,Management Fee,"(20,160.00)",2023Q2,,auto-generated synthetic report row,,,,,,,
+NorthBridge Capital Partners IV,Keystone State Pension,INV-100,,,,2023Q2,"$5,760,000.00",auto-generated synthetic report row,"Jun 30, 2023",Fund Expense,,,,,
+,,,09/30/2023,capital call,,2023Q3,"5,760,000.00",auto-generated synthetic report row,,,NorthBridge Capital IV,Keystone State Pension,INV-100,"-518,400",
+,,,,,,2023Q3,,auto-generated synthetic report row,2023/09/30,Distribution,NorthBridge Capital IV,Keystone State Pension,INV-100,0.00,
+,,,"Sep 30, 2023",Mgmt Fee,,2023Q3,"$5,760,000.00",auto-generated synthetic report row,,,NorthBridge Capital IV,Keystone State Pension,INV-100,,
+,,,,,,2023Q3,"5,760,000",auto-generated synthetic report row,2023-09-30,Fund Expense,NorthBridge Capital IV,Keystone State Pension,INV-100,"$-6,912.00",
+North Bridge Capital Partners IV,,INV-100,2023/12/31,Contribution,"(576,000.00)",2023Q4,,auto-generated synthetic report row,,,,Keystone State Pension,,,
+North Bridge Capital Partners IV,,INV-100,,,,2023Q4,"$5,760,000.00",auto-generated synthetic report row,"Dec 31, 2023",distribution,,Keystone State Pension,,,
+North Bridge Capital Partners IV,,INV-100,2023-12-31,Mgmt Fee,"$-20,160.00",2023Q4,"5,760,000",auto-generated synthetic report row,,,,Keystone State Pension,,,
+North Bridge Capital Partners IV,,INV-100,,,"-6,912",2023Q4,"5,760,000.00",auto-generated synthetic report row,12/31/2023,expense,,Keystone State Pension,,,
+North Bridge Capital Partners IV,,INV-100,2023/12/31,Recallable Distribution,"57,600.00",2023Q4,,auto-generated synthetic report row,,,,Keystone State Pension,,,
+,Keystone State Pension,,"Mar 31, 2024",Contrib.,,2024Q1,"$5,760,000.00",auto-generated synthetic report row,,,NorthBridge Capital Partners IV,,INV-100,,
+,Keystone State Pension,,,,,2024Q1,"5,760,000",auto-generated synthetic report row,2024-03-31,distribution,NorthBridge Capital Partners IV,,INV-100,"$345,600.00",
+,Keystone State Pension,,03/31/2024,fee,,2024Q1,"5,760,000.00",auto-generated synthetic report row,,,NorthBridge Capital Partners IV,,INV-100,"-20,160",
+,Keystone State Pension,,,,,2024Q1,,auto-generated synthetic report row,2024/03/31,Expense,NorthBridge Capital Partners IV,,INV-100,"(6,912.00)",
+NorthBridge Capital IV,,INV-100,2024-06-30,Contrib.,"$-691,200.00",2024Q2,"5,760,000",auto-generated synthetic report row,,,,Keystone State Pension,,,
+NorthBridge Capital IV,,INV-100,,,"518,400",2024Q2,"5,760,000.00",auto-generated synthetic report row,06/30/2024,Dist.,,Keystone State Pension,,,
+NorthBridge Capital IV,,INV-100,2024/06/30,Management Fee,"(20,160.00)",2024Q2,,auto-generated synthetic report row,,,,Keystone State Pension,,,
+NorthBridge Capital IV,,INV-100,,,,2024Q2,"$5,760,000.00",auto-generated synthetic report row,"Jun 30, 2024",Fund Expense,,Keystone State Pension,,,
+NorthBridge Capital IV,,INV-100,2024-06-30,Recallable Dist.,"$57,600.00",2024Q2,"5,760,000",auto-generated synthetic report row,,,,Keystone State Pension,,,
+NorthBridge Capital IV,Harborview Endowment,INV-101,06/30/2023,capital call,"-345,600",2023Q2,,auto-generated synthetic report row,,,,,,,"4,320,000.00"
+NorthBridge Capital IV,Harborview Endowment,INV-101,,,0.00,2023Q2,,auto-generated synthetic report row,2023/06/30,Distribution,,,,,
+NorthBridge Capital IV,Harborview Endowment,INV-101,"Jun 30, 2023",Mgmt Fee,,2023Q2,,auto-generated synthetic report row,,,,,,,"$4,320,000.00"
+NorthBridge Capital IV,Harborview Endowment,INV-101,,,"$-5,184.00",2023Q2,,auto-generated synthetic report row,2023-06-30,Fund Expense,,,,,"4,320,000"
+,,,2023/09/30,Contribution,,2023Q3,,auto-generated synthetic report row,,,North Bridge Capital Partners IV,Harborview Endowment,INV-101,"(388,800.00)",
+,,,,,,2023Q3,,auto-generated synthetic report row,"Sep 30, 2023",distribution,North Bridge Capital Partners IV,Harborview Endowment,INV-101,,"$4,320,000.00"
+,,,2023-09-30,Mgmt Fee,,2023Q3,,auto-generated synthetic report row,,,North Bridge Capital Partners IV,Harborview Endowment,INV-101,"$-15,120.00","4,320,000"
+,,,,,,2023Q3,,auto-generated synthetic report row,09/30/2023,expense,North Bridge Capital Partners IV,Harborview Endowment,INV-101,"-5,184","4,320,000.00"
+NorthBridge Capital Partners IV,,INV-101,"Dec 31, 2023",Contrib.,,2023Q4,,auto-generated synthetic report row,,,,Harborview Endowment,,,"$4,320,000.00"
+NorthBridge Capital Partners IV,,INV-101,,,"$129,600.00",2023Q4,,auto-generated synthetic report row,2023-12-31,distribution,,Harborview Endowment,,,"4,320,000"
+NorthBridge Capital Partners IV,,INV-101,12/31/2023,fee,"-15,120",2023Q4,,auto-generated synthetic report row,,,,Harborview Endowment,,,"4,320,000.00"
+NorthBridge Capital Partners IV,,INV-101,,,"(5,184.00)",2023Q4,,auto-generated synthetic report row,2023/12/31,Expense,,Harborview Endowment,,,
+NorthBridge Capital Partners IV,,INV-101,"Dec 31, 2023",Recallable Dist.,,2023Q4,,auto-generated synthetic report row,,,,Harborview Endowment,,,"$4,320,000.00"
+,Harborview Endowment,,2024-03-31,Contrib.,,2024Q1,,auto-generated synthetic report row,,,NorthBridge Capital IV,,INV-101,"$-475,200.00","4,320,000"
+,Harborview Endowment,,,,,2024Q1,,auto-generated synthetic report row,03/31/2024,Dist.,NorthBridge Capital IV,,INV-101,"259,200","4,320,000.00"
+,Harborview Endowment,,2024/03/31,Management Fee,,2024Q1,,auto-generated synthetic report row,,,NorthBridge Capital IV,,INV-101,"(15,120.00)",
+,Harborview Endowment,,,,,2024Q1,,auto-generated synthetic report row,"Mar 31, 2024",Fund Expense,NorthBridge Capital IV,,INV-101,,"$4,320,000.00"
+North Bridge Capital Partners IV,,INV-101,06/30/2024,capital call,"-518,400",2024Q2,,auto-generated synthetic report row,,,,Harborview Endowment,,,"4,320,000.00"
+North Bridge Capital Partners IV,,INV-101,,,"388,800.00",2024Q2,,auto-generated synthetic report row,2024/06/30,Distribution,,Harborview Endowment,,,
+North Bridge Capital Partners IV,,INV-101,"Jun 30, 2024",Mgmt Fee,,2024Q2,,auto-generated synthetic report row,,,,Harborview Endowment,,,"$4,320,000.00"
+North Bridge Capital Partners IV,,INV-101,,,"$-5,184.00",2024Q2,,auto-generated synthetic report row,2024-06-30,Fund Expense,,Harborview Endowment,,,"4,320,000"
+North Bridge Capital Partners IV,,INV-101,06/30/2024,recallable distribution,"43,200",2024Q2,,auto-generated synthetic report row,,,,Harborview Endowment,,,"4,320,000.00"
+North Bridge Capital Partners IV,Granite Family Office,INV-102,2023/06/30,Contribution,"(273,600.00)",2023Q2,,auto-generated synthetic report row,,,,,,,
+North Bridge Capital Partners IV,Granite Family Office,INV-102,,,,2023Q2,"$3,420,000.00",auto-generated synthetic report row,"Jun 30, 2023",distribution,,,,,
+North Bridge Capital Partners IV,Granite Family Office,INV-102,2023-06-30,Mgmt Fee,"$-11,970.00",2023Q2,"3,420,000",auto-generated synthetic report row,,,,,,,
+North Bridge Capital Partners IV,Granite Family Office,INV-102,,,"-4,104",2023Q2,"3,420,000.00",auto-generated synthetic report row,06/30/2023,expense,,,,,
+,,,"Sep 30, 2023",Contrib.,,2023Q3,"$3,420,000.00",auto-generated synthetic report row,,,NorthBridge Capital Partners IV,Granite Family Office,INV-102,,
+,,,,,,2023Q3,"3,420,000",auto-generated synthetic report row,2023-09-30,distribution,NorthBridge Capital Partners IV,Granite Family Office,INV-102,$0.00,
+,,,09/30/2023,fee,,2023Q3,"3,420,000.00",auto-generated synthetic report row,,,NorthBridge Capital Partners IV,Granite Family Office,INV-102,"-11,970",
+,,,,,,2023Q3,,auto-generated synthetic report row,2023/09/30,Expense,NorthBridge Capital Partners IV,Granite Family Office,INV-102,"(4,104.00)",
+NorthBridge Capital IV,,INV-102,2023-12-31,Contrib.,"$-342,000.00",2023Q4,"3,420,000",auto-generated synthetic report row,,,,Granite Family Office,,,
+NorthBridge Capital IV,,INV-102,,,"102,600",2023Q4,"3,420,000.00",auto-generated synthetic report row,12/31/2023,Dist.,,Granite Family Office,,,
+NorthBridge Capital IV,,INV-102,2023/12/31,Management Fee,"(11,970.00)",2023Q4,,auto-generated synthetic report row,,,,Granite Family Office,,,
+NorthBridge Capital IV,,INV-102,,,,2023Q4,"$3,420,000.00",auto-generated synthetic report row,"Dec 31, 2023",Fund Expense,,Granite Family Office,,,
+NorthBridge Capital IV,,INV-102,2023-12-31,Recallable Dist.,"$34,200.00",2023Q4,"3,420,000",auto-generated synthetic report row,,,,Granite Family Office,,,
+,Granite Family Office,,03/31/2024,capital call,,2024Q1,"3,420,000.00",auto-generated synthetic report row,,,North Bridge Capital Partners IV,,INV-102,"-376,200",
+,Granite Family Office,,,,,2024Q1,,auto-generated synthetic report row,2024/03/31,Distribution,North Bridge Capital Partners IV,,INV-102,"205,200.00",
+,Granite Family Office,,"Mar 31, 2024",Mgmt Fee,,2024Q1,"$3,420,000.00",auto-generated synthetic report row,,,North Bridge Capital Partners IV,,INV-102,,
+,Granite Family Office,,,,,2024Q1,"3,420,000",auto-generated synthetic report row,2024-03-31,Fund Expense,North Bridge Capital Partners IV,,INV-102,"$-4,104.00",
+NorthBridge Capital Partners IV,,INV-102,2024/06/30,Contribution,"(410,400.00)",2024Q2,,auto-generated synthetic report row,,,,Granite Family Office,,,
+NorthBridge Capital Partners IV,,INV-102,,,,2024Q2,"$3,420,000.00",auto-generated synthetic report row,"Jun 30, 2024",distribution,,Granite Family Office,,,
+NorthBridge Capital Partners IV,,INV-102,2024-06-30,Mgmt Fee,"$-11,970.00",2024Q2,"3,420,000",auto-generated synthetic report row,,,,Granite Family Office,,,
+NorthBridge Capital Partners IV,,INV-102,,,"-4,104",2024Q2,"3,420,000.00",auto-generated synthetic report row,06/30/2024,expense,,Granite Family Office,,,
+NorthBridge Capital Partners IV,,INV-102,2024/06/30,Recallable Distribution,"34,200.00",2024Q2,,auto-generated synthetic report row,,,,Granite Family Office,,,
+NorthBridge Capital Partners IV,Summit County Retirement Plan,INV-103,"Jun 30, 2023",Contrib.,,2023Q2,,auto-generated synthetic report row,,,,,,,"$4,500,000.00"
+NorthBridge Capital Partners IV,Summit County Retirement Plan,INV-103,,,$0.00,2023Q2,,auto-generated synthetic report row,2023-06-30,distribution,,,,,"4,500,000"
+NorthBridge Capital Partners IV,Summit County Retirement Plan,INV-103,06/30/2023,fee,"-15,750",2023Q2,,auto-generated synthetic report row,,,,,,,"4,500,000.00"
+NorthBridge Capital Partners IV,Summit County Retirement Plan,INV-103,,,"(5,400.00)",2023Q2,,auto-generated synthetic report row,2023/06/30,Expense,,,,,
+,,,2023-09-30,Contrib.,,2023Q3,,auto-generated synthetic report row,,,NorthBridge Capital IV,Summit County Retirement Plan,INV-103,"$-405,000.00","4,500,000"
+,,,,,,2023Q3,,auto-generated synthetic report row,09/30/2023,Dist.,NorthBridge Capital IV,Summit County Retirement Plan,INV-103,0,"4,500,000.00"
+,,,2023/09/30,Management Fee,,2023Q3,,auto-generated synthetic report row,,,NorthBridge Capital IV,Summit County Retirement Plan,INV-103,"(15,750.00)",
+,,,,,,2023Q3,,auto-generated synthetic report row,"Sep 30, 2023",Fund Expense,NorthBridge Capital IV,Summit County Retirement Plan,INV-103,,"$4,500,000.00"
+North Bridge Capital Partners IV,,INV-103,12/31/2023,capital call,"-450,000",2023Q4,,auto-generated synthetic report row,,,,Summit County Retirement Plan,,,"4,500,000.00"
+North Bridge Capital Partners IV,,INV-103,,,"135,000.00",2023Q4,,auto-generated synthetic report row,2023/12/31,Distribution,,Summit County Retirement Plan,,,
+North Bridge Capital Partners IV,,INV-103,"Dec 31, 2023",Mgmt Fee,,2023Q4,,auto-generated synthetic report row,,,,Summit County Retirement Plan,,,"$4,500,000.00"
+North Bridge Capital Partners IV,,INV-103,,,"$-5,400.00",2023Q4,,auto-generated synthetic report row,2023-12-31,Fund Expense,,Summit County Retirement Plan,,,"4,500,000"
+North Bridge Capital Partners IV,,INV-103,12/31/2023,recallable distribution,"45,000",2023Q4,,auto-generated synthetic report row,,,,Summit County Retirement Plan,,,"4,500,000.00"
+,Summit County Retirement Plan,,2024/03/31,Contribution,,2024Q1,,auto-generated synthetic report row,,,NorthBridge Capital Partners IV,,INV-103,"(495,000.00)",
+,Summit County Retirement Plan,,,,,2024Q1,,auto-generated synthetic report row,"Mar 31, 2024",distribution,NorthBridge Capital Partners IV,,INV-103,,"$4,500,000.00"
+,Summit County Retirement Plan,,2024-03-31,Mgmt Fee,,2024Q1,,auto-generated synthetic report row,,,NorthBridge Capital Partners IV,,INV-103,"$-15,750.00","4,500,000"
+,Summit County Retirement Plan,,,,,2024Q1,,auto-generated synthetic report row,03/31/2024,expense,NorthBridge Capital Partners IV,,INV-103,"-5,400","4,500,000.00"
+NorthBridge Capital IV,,INV-103,"Jun 30, 2024",Contrib.,,2024Q2,,auto-generated synthetic report row,,,,Summit County Retirement Plan,,,"$4,500,000.00"
+NorthBridge Capital IV,,INV-103,,,"$405,000.00",2024Q2,,auto-generated synthetic report row,2024-06-30,distribution,,Summit County Retirement Plan,,,"4,500,000"
+NorthBridge Capital IV,,INV-103,06/30/2024,fee,"-15,750",2024Q2,,auto-generated synthetic report row,,,,Summit County Retirement Plan,,,"4,500,000.00"
+NorthBridge Capital IV,,INV-103,,,"(5,400.00)",2024Q2,,auto-generated synthetic report row,2024/06/30,Expense,,Summit County Retirement Plan,,,
+NorthBridge Capital IV,,INV-103,"Jun 30, 2024",Recallable Dist.,,2024Q2,,auto-generated synthetic report row,,,,Summit County Retirement Plan,,,"$4,500,000.00"
+Summit Harbor Growth Equity II,Keystone State Pension,INV-100,06/30/2023,capital call,"-563,200",2023Q2,"7,040,000.00",auto-generated synthetic report row,,,,,,,
+Summit Harbor Growth Equity II,Keystone State Pension,INV-100,,,0.00,2023Q2,,auto-generated synthetic report row,2023/06/30,Distribution,,,,,
+Summit Harbor Growth Equity II,Keystone State Pension,INV-100,"Jun 30, 2023",Mgmt Fee,,2023Q2,"$7,040,000.00",auto-generated synthetic report row,,,,,,,
+Summit Harbor Growth Equity II,Keystone State Pension,INV-100,,,"$-8,448.00",2023Q2,"7,040,000",auto-generated synthetic report row,2023-06-30,Fund Expense,,,,,
+,,,2023/09/30,Contribution,,2023Q3,,auto-generated synthetic report row,,,Summit Harbor Growth Eq. II,Keystone State Pension,INV-100,"(633,600.00)",
+,,,,,,2023Q3,"$7,040,000.00",auto-generated synthetic report row,"Sep 30, 2023",distribution,Summit Harbor Growth Eq. II,Keystone State Pension,INV-100,,
+,,,2023-09-30,Mgmt Fee,,2023Q3,"7,040,000",auto-generated synthetic report row,,,Summit Harbor Growth Eq. II,Keystone State Pension,INV-100,"$-24,640.00",
+,,,,,,2023Q3,"7,040,000.00",auto-generated synthetic report row,09/30/2023,expense,Summit Harbor Growth Eq. II,Keystone State Pension,INV-100,"-8,448",
+SummitHarbor Growth Equity Fund II,,INV-100,"Dec 31, 2023",Contrib.,,2023Q4,"$7,040,000.00",auto-generated synthetic report row,,,,Keystone State Pension,,,
+SummitHarbor Growth Equity Fund II,,INV-100,,,"$211,200.00",2023Q4,"7,040,000",auto-generated synthetic report row,2023-12-31,distribution,,Keystone State Pension,,,
+SummitHarbor Growth Equity Fund II,,INV-100,12/31/2023,fee,"-24,640",2023Q4,"7,040,000.00",auto-generated synthetic report row,,,,Keystone State Pension,,,
+SummitHarbor Growth Equity Fund II,,INV-100,,,"(8,448.00)",2023Q4,,auto-generated synthetic report row,2023/12/31,Expense,,Keystone State Pension,,,
+SummitHarbor Growth Equity Fund II,,INV-100,"Dec 31, 2023",Recallable Dist.,,2023Q4,"$7,040,000.00",auto-generated synthetic report row,,,,Keystone State Pension,,,
+,Keystone State Pension,,2024-03-31,Contrib.,,2024Q1,"7,040,000",auto-generated synthetic report row,,,Summit Harbor Growth Equity II,,INV-100,"$-774,400.00",
+,Keystone State Pension,,,,,2024Q1,"7,040,000.00",auto-generated synthetic report row,03/31/2024,Dist.,Summit Harbor Growth Equity II,,INV-100,"422,400",
+,Keystone State Pension,,2024/03/31,Management Fee,,2024Q1,,auto-generated synthetic report row,,,Summit Harbor Growth Equity II,,INV-100,"(24,640.00)",
+,Keystone State Pension,,,,,2024Q1,"$7,040,000.00",auto-generated synthetic report row,"Mar 31, 2024",Fund Expense,Summit Harbor Growth Equity II,,INV-100,,
+Summit Harbor Growth Eq. II,,INV-100,06/30/2024,capital call,"-844,800",2024Q2,"7,040,000.00",auto-generated synthetic report row,,,,Keystone State Pension,,,
+Summit Harbor Growth Eq. II,,INV-100,,,"633,600.00",2024Q2,,auto-generated synthetic report row,2024/06/30,Distribution,,Keystone State Pension,,,
+Summit Harbor Growth Eq. II,,INV-100,"Jun 30, 2024",Mgmt Fee,,2024Q2,"$7,040,000.00",auto-generated synthetic report row,,,,Keystone State Pension,,,
+Summit Harbor Growth Eq. II,,INV-100,,,"$-8,448.00",2024Q2,"7,040,000",auto-generated synthetic report row,2024-06-30,Fund Expense,,Keystone State Pension,,,
+Summit Harbor Growth Eq. II,,INV-100,06/30/2024,recallable distribution,"70,400",2024Q2,"7,040,000.00",auto-generated synthetic report row,,,,Keystone State Pension,,,
+Summit Harbor Growth Eq. II,Harborview Endowment,INV-101,2023/06/30,Contribution,"(422,400.00)",2023Q2,,auto-generated synthetic report row,,,,,,,
+Summit Harbor Growth Eq. II,Harborview Endowment,INV-101,,,,2023Q2,,auto-generated synthetic report row,"Jun 30, 2023",distribution,,,,,"$5,280,000.00"
+Summit Harbor Growth Eq. II,Harborview Endowment,INV-101,2023-06-30,Mgmt Fee,"$-18,480.00",2023Q2,,auto-generated synthetic report row,,,,,,,"5,280,000"
+Summit Harbor Growth Eq. II,Harborview Endowment,INV-101,,,"-6,336",2023Q2,,auto-generated synthetic report row,06/30/2023,expense,,,,,"5,280,000.00"
+,,,"Sep 30, 2023",Contrib.,,2023Q3,,auto-generated synthetic report row,,,SummitHarbor Growth Equity Fund II,Harborview Endowment,INV-101,,"$5,280,000.00"
+,,,,,,2023Q3,,auto-generated synthetic report row,2023-09-30,distribution,SummitHarbor Growth Equity Fund II,Harborview Endowment,INV-101,$0.00,"5,280,000"
+,,,09/30/2023,fee,,2023Q3,,auto-generated synthetic report row,,,SummitHarbor Growth Equity Fund II,Harborview Endowment,INV-101,"-18,480","5,280,000.00"
+,,,,,,2023Q3,,auto-generated synthetic report row,2023/09/30,Expense,SummitHarbor Growth Equity Fund II,Harborview Endowment,INV-101,"(6,336.00)",
+Summit Harbor Growth Equity II,,INV-101,2023-12-31,Contrib.,"$-528,000.00",2023Q4,,auto-generated synthetic report row,,,,Harborview Endowment,,,"5,280,000"
+Summit Harbor Growth Equity II,,INV-101,,,"158,400",2023Q4,,auto-generated synthetic report row,12/31/2023,Dist.,,Harborview Endowment,,,"5,280,000.00"
+Summit Harbor Growth Equity II,,INV-101,2023/12/31,Management Fee,"(18,480.00)",2023Q4,,auto-generated synthetic report row,,,,Harborview Endowment,,,
+Summit Harbor Growth Equity II,,INV-101,,,,2023Q4,,auto-generated synthetic report row,"Dec 31, 2023",Fund Expense,,Harborview Endowment,,,"$5,280,000.00"
+Summit Harbor Growth Equity II,,INV-101,2023-12-31,Recallable Dist.,"$52,800.00",2023Q4,,auto-generated synthetic report row,,,,Harborview Endowment,,,"5,280,000"
+,Harborview Endowment,,03/31/2024,capital call,,2024Q1,,auto-generated synthetic report row,,,Summit Harbor Growth Eq. II,,INV-101,"-580,800","5,280,000.00"
+,Harborview Endowment,,,,,2024Q1,,auto-generated synthetic report row,2024/03/31,Distribution,Summit Harbor Growth Eq. II,,INV-101,"316,800.00",
+,Harborview Endowment,,"Mar 31, 2024",Mgmt Fee,,2024Q1,,auto-generated synthetic report row,,,Summit Harbor Growth Eq. II,,INV-101,,"$5,280,000.00"
+,Harborview Endowment,,,,,2024Q1,,auto-generated synthetic report row,2024-03-31,Fund Expense,Summit Harbor Growth Eq. II,,INV-101,"$-6,336.00","5,280,000"
+SummitHarbor Growth Equity Fund II,,INV-101,2024/06/30,Contribution,"(633,600.00)",2024Q2,,auto-generated synthetic report row,,,,Harborview Endowment,,,
+SummitHarbor Growth Equity Fund II,,INV-101,,,,2024Q2,,auto-generated synthetic report row,"Jun 30, 2024",distribution,,Harborview Endowment,,,"$5,280,000.00"
+SummitHarbor Growth Equity Fund II,,INV-101,2024-06-30,Mgmt Fee,"$-18,480.00",2024Q2,,auto-generated synthetic report row,,,,Harborview Endowment,,,"5,280,000"
+SummitHarbor Growth Equity Fund II,,INV-101,,,"-6,336",2024Q2,,auto-generated synthetic report row,06/30/2024,expense,,Harborview Endowment,,,"5,280,000.00"
+SummitHarbor Growth Equity Fund II,,INV-101,2024/06/30,Recallable Distribution,"52,800.00",2024Q2,,auto-generated synthetic report row,,,,Harborview Endowment,,,

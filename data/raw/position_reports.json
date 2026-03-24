@@ -1,0 +1,542 @@
+[
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$5,760,000.00",
+    "called_capital":"2,073,600",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"5,760,000",
+    "called_capital":"2,534,400.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"NorthBridge Capital Partners IV",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"5,760,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$172,800.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$3,456,000.00",
+    "distributed_to_date":"345,600",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$5,760,000.00",
+    "called_capital":"3,916,800",
+    "distributed_to_date":"518,400.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$4,320,000.00",
+    "called_capital":"1,555,200",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"4,320,000",
+    "called_capital":"1,900,800.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"NorthBridge Capital Partners IV",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"4,320,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$129,600.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$2,592,000.00",
+    "distributed_to_date":"259,200",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$4,320,000.00",
+    "called_capital":"2,937,600",
+    "distributed_to_date":"388,800.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$3,420,000.00",
+    "called_capital":"1,231,200",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"3,420,000",
+    "called_capital":"1,504,800.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"NorthBridge Capital Partners IV",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"3,420,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$102,600.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$2,052,000.00",
+    "distributed_to_date":"205,200",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$3,420,000.00",
+    "called_capital":"2,325,600",
+    "distributed_to_date":"307,800.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$4,500,000.00",
+    "called_capital":"1,620,000",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"4,500,000",
+    "called_capital":"1,980,000.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"NorthBridge Capital Partners IV",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"4,500,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$135,000.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"NorthBridge Capital IV",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$2,700,000.00",
+    "distributed_to_date":"270,000",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"North Bridge Capital Partners IV",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$4,500,000.00",
+    "called_capital":"3,060,000",
+    "distributed_to_date":"405,000.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$7,040,000.00",
+    "called_capital":"2,534,400",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"7,040,000",
+    "called_capital":"3,097,600.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Equity II",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"7,040,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$211,200.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$4,224,000.00",
+    "distributed_to_date":"422,400",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$7,040,000.00",
+    "called_capital":"4,787,200",
+    "distributed_to_date":"633,600.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$5,280,000.00",
+    "called_capital":"1,900,800",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"5,280,000",
+    "called_capital":"2,323,200.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Equity II",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"5,280,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$158,400.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$3,168,000.00",
+    "distributed_to_date":"316,800",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$5,280,000.00",
+    "called_capital":"3,590,400",
+    "distributed_to_date":"475,200.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$4,180,000.00",
+    "called_capital":"1,504,800",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"4,180,000",
+    "called_capital":"1,839,200.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Equity II",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"4,180,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$125,400.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$2,508,000.00",
+    "distributed_to_date":"250,800",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$4,180,000.00",
+    "called_capital":"2,842,400",
+    "distributed_to_date":"376,200.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$5,500,000.00",
+    "called_capital":"1,980,000",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"5,500,000",
+    "called_capital":"2,420,000.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Equity II",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"5,500,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$165,000.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Summit Harbor Growth Eq. II",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$3,300,000.00",
+    "distributed_to_date":"330,000",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"SummitHarbor Growth Equity Fund II",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$5,500,000.00",
+    "called_capital":"3,740,000",
+    "distributed_to_date":"495,000.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$5,120,000.00",
+    "called_capital":"1,843,200",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"5,120,000",
+    "called_capital":"2,252,800.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opportunities I",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"5,120,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$153,600.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$3,072,000.00",
+    "distributed_to_date":"307,200",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Keystone State Pension",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$5,120,000.00",
+    "called_capital":"3,481,600",
+    "distributed_to_date":"460,800.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$3,840,000.00",
+    "called_capital":"1,382,400",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"3,840,000",
+    "called_capital":"1,689,600.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opportunities I",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"3,840,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$115,200.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$2,304,000.00",
+    "distributed_to_date":"230,400",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Harborview Endowment",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$3,840,000.00",
+    "called_capital":"2,611,200",
+    "distributed_to_date":"345,600.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$3,040,000.00",
+    "called_capital":"1,094,400",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"3,040,000",
+    "called_capital":"1,337,600.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opportunities I",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"3,040,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$91,200.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$1,824,000.00",
+    "distributed_to_date":"182,400",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Granite Family Office",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$3,040,000.00",
+    "called_capital":"2,067,200",
+    "distributed_to_date":"273,600.00",
+    "quarter":"2024Q2"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2023-06-30",
+    "commitment_amount":"$4,000,000.00",
+    "called_capital":"1,440,000",
+    "distributed_to_date":"0.00",
+    "quarter":"2023Q2"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"09\/30\/2023",
+    "commitment_amount":"4,000,000",
+    "called_capital":"1,760,000.00",
+    "distributed_to_date":null,
+    "quarter":"2023Q3"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opportunities I",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2023\/12\/31",
+    "commitment_amount":"4,000,000.00",
+    "called_capital":null,
+    "distributed_to_date":"$120,000.00",
+    "quarter":"2023Q4"
+  },
+  {
+    "fund_name":"Crescent Ridge Secondary Opps I",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"Mar 31, 2024",
+    "commitment_amount":null,
+    "called_capital":"$2,400,000.00",
+    "distributed_to_date":"240,000",
+    "quarter":"2024Q1"
+  },
+  {
+    "fund_name":"CrescentRidge Secondary Opportunities Fund I",
+    "investor_name":"Summit County Retirement Plan",
+    "quarter_end":"2024-06-30",
+    "commitment_amount":"$4,000,000.00",
+    "called_capital":"2,720,000",
+    "distributed_to_date":"360,000.00",
+    "quarter":"2024Q2"
+  }
+]

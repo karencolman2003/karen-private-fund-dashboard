@@ -1,0 +1,61 @@
+Fund,Investor,Snapshot Date,NAV,Unfunded Commitment,Quarter Label,Fund ID,Investor ID,snapshot_date,ending_nav,unfunded,lp_name,fund
+NorthBridge Capital Partners IV,Keystone State Pension,2023-06-30,"$4,147,200.00","$3,686,400.00",2023Q2,FUND-001,INV-100,,,,,
+NorthBridge Capital IV,Keystone State Pension,,,,2023Q3,,INV-100,09/30/2023,"4,492,800","3,225,600",,
+North Bridge Capital Partners IV,Keystone State Pension,2023/12/31,"4,838,400.00",,2023Q4,FUND-001,,,,"2,764,800.00",,
+NorthBridge Capital Partners IV,Keystone State Pension,,,,2024Q1,FUND-001,INV-100,"Mar 31, 2024",,,,
+NorthBridge Capital IV,Keystone State Pension,2024-06-30,"$5,529,600.00",,2024Q2,FUND-001,INV-100,,,"$1,843,200.00",,
+NorthBridge Capital Partners IV,,2023-06-30,"3,110,400","$2,764,800.00",2023Q2,FUND-001,INV-101,,,,Harborview Endowment,
+NorthBridge Capital IV,,,,,2023Q3,,INV-101,09/30/2023,"3,369,600.00","2,419,200",Harborview Endowment,
+North Bridge Capital Partners IV,,2023/12/31,,,2023Q4,FUND-001,,,,"2,073,600.00",Harborview Endowment,
+NorthBridge Capital Partners IV,,,,,2024Q1,FUND-001,INV-101,"Mar 31, 2024","$3,888,000.00",,Harborview Endowment,
+NorthBridge Capital IV,,2024-06-30,"4,147,200",,2024Q2,FUND-001,INV-101,,,"$1,382,400.00",Harborview Endowment,
+NorthBridge Capital Partners IV,Granite Family Office,2023-06-30,"2,462,400.00","$2,188,800.00",2023Q2,FUND-001,INV-102,,,,,
+NorthBridge Capital IV,Granite Family Office,,,,2023Q3,,INV-102,09/30/2023,,"1,915,200",,
+North Bridge Capital Partners IV,Granite Family Office,2023/12/31,"$2,872,800.00",,2023Q4,FUND-001,,,,"1,641,600.00",,
+NorthBridge Capital Partners IV,Granite Family Office,,,,2024Q1,FUND-001,INV-102,"Mar 31, 2024","3,078,000",,,
+NorthBridge Capital IV,Granite Family Office,2024-06-30,"3,283,200.00",,2024Q2,FUND-001,INV-102,,,"$1,094,400.00",,
+NorthBridge Capital Partners IV,,2023-06-30,,"$2,880,000.00",2023Q2,FUND-001,INV-103,,,,Summit County Retirement Plan,
+NorthBridge Capital IV,,,,,2023Q3,,INV-103,09/30/2023,"$3,510,000.00","2,520,000",Summit County Retirement Plan,
+North Bridge Capital Partners IV,,2023/12/31,"3,780,000",,2023Q4,FUND-001,,,,"2,160,000.00",Summit County Retirement Plan,
+NorthBridge Capital Partners IV,,,,,2024Q1,FUND-001,INV-103,"Mar 31, 2024","4,050,000.00",,Summit County Retirement Plan,
+NorthBridge Capital IV,,2024-06-30,,,2024Q2,FUND-001,INV-103,,,"$1,440,000.00",Summit County Retirement Plan,
+,Keystone State Pension,2023-06-30,"$5,068,800.00","4,505,600",2023Q2,FUND-002,INV-100,,,,,Summit Harbor Growth Eq. II
+,Keystone State Pension,,,,2023Q3,,INV-100,09/30/2023,"5,491,200","3,942,400.00",,SummitHarbor Growth Equity Fund II
+,Keystone State Pension,2023/12/31,"5,913,600.00",,2023Q4,FUND-002,,,,,,Summit Harbor Growth Equity II
+,Keystone State Pension,,,"$2,816,000.00",2024Q1,FUND-002,INV-100,"Mar 31, 2024",,,,Summit Harbor Growth Eq. II
+,Keystone State Pension,2024-06-30,"$6,758,400.00",,2024Q2,FUND-002,INV-100,,,"2,252,800",,SummitHarbor Growth Equity Fund II
+,,2023-06-30,"3,801,600","3,379,200",2023Q2,FUND-002,INV-101,,,,Harborview Endowment,Summit Harbor Growth Eq. II
+,,,,,2023Q3,,INV-101,09/30/2023,"4,118,400.00","2,956,800.00",Harborview Endowment,SummitHarbor Growth Equity Fund II
+,,2023/12/31,,,2023Q4,FUND-002,,,,,Harborview Endowment,Summit Harbor Growth Equity II
+,,,,"$2,112,000.00",2024Q1,FUND-002,INV-101,"Mar 31, 2024","$4,752,000.00",,Harborview Endowment,Summit Harbor Growth Eq. II
+,,2024-06-30,"5,068,800",,2024Q2,FUND-002,INV-101,,,"1,689,600",Harborview Endowment,SummitHarbor Growth Equity Fund II
+,Granite Family Office,2023-06-30,"3,009,600.00","2,675,200",2023Q2,FUND-002,INV-102,,,,,Summit Harbor Growth Eq. II
+,Granite Family Office,,,,2023Q3,,INV-102,09/30/2023,,"2,340,800.00",,SummitHarbor Growth Equity Fund II
+,Granite Family Office,2023/12/31,"$3,511,200.00",,2023Q4,FUND-002,,,,,,Summit Harbor Growth Equity II
+,Granite Family Office,,,"$1,672,000.00",2024Q1,FUND-002,INV-102,"Mar 31, 2024","3,762,000",,,Summit Harbor Growth Eq. II
+,Granite Family Office,2024-06-30,"4,012,800.00",,2024Q2,FUND-002,INV-102,,,"1,337,600",,SummitHarbor Growth Equity Fund II
+,,2023-06-30,,"3,520,000",2023Q2,FUND-002,INV-103,,,,Summit County Retirement Plan,Summit Harbor Growth Eq. II
+,,,,,2023Q3,,INV-103,09/30/2023,"$4,290,000.00","3,080,000.00",Summit County Retirement Plan,SummitHarbor Growth Equity Fund II
+,,2023/12/31,"4,620,000",,2023Q4,FUND-002,,,,,Summit County Retirement Plan,Summit Harbor Growth Equity II
+,,,,"$2,200,000.00",2024Q1,FUND-002,INV-103,"Mar 31, 2024","4,950,000.00",,Summit County Retirement Plan,Summit Harbor Growth Eq. II
+,,2024-06-30,,,2024Q2,FUND-002,INV-103,,,"1,760,000",Summit County Retirement Plan,SummitHarbor Growth Equity Fund II
+CrescentRidge Secondary Opportunities Fund I,Keystone State Pension,2023-06-30,"$3,686,400.00","3,276,800.00",2023Q2,FUND-003,INV-100,,,,,
+Crescent Ridge Secondary Opportunities I,Keystone State Pension,,,,2023Q3,,INV-100,09/30/2023,"3,993,600",,,
+Crescent Ridge Secondary Opps I,Keystone State Pension,2023/12/31,"4,300,800.00",,2023Q4,FUND-003,,,,"$2,457,600.00",,
+CrescentRidge Secondary Opportunities Fund I,Keystone State Pension,,,"2,048,000",2024Q1,FUND-003,INV-100,"Mar 31, 2024",,,,
+Crescent Ridge Secondary Opportunities I,Keystone State Pension,2024-06-30,"$4,915,200.00",,2024Q2,FUND-003,INV-100,,,"1,638,400.00",,
+CrescentRidge Secondary Opportunities Fund I,,2023-06-30,"2,764,800","2,457,600.00",2023Q2,FUND-003,INV-101,,,,Harborview Endowment,
+Crescent Ridge Secondary Opportunities I,,,,,2023Q3,,INV-101,09/30/2023,"2,995,200.00",,Harborview Endowment,
+Crescent Ridge Secondary Opps I,,2023/12/31,,,2023Q4,FUND-003,,,,"$1,843,200.00",Harborview Endowment,
+CrescentRidge Secondary Opportunities Fund I,,,,"1,536,000",2024Q1,FUND-003,INV-101,"Mar 31, 2024","$3,456,000.00",,Harborview Endowment,
+Crescent Ridge Secondary Opportunities I,,2024-06-30,"3,686,400",,2024Q2,FUND-003,INV-101,,,"1,228,800.00",Harborview Endowment,
+CrescentRidge Secondary Opportunities Fund I,Granite Family Office,2023-06-30,"2,188,800.00","1,945,600.00",2023Q2,FUND-003,INV-102,,,,,
+Crescent Ridge Secondary Opportunities I,Granite Family Office,,,,2023Q3,,INV-102,09/30/2023,,,,
+Crescent Ridge Secondary Opps I,Granite Family Office,2023/12/31,"$2,553,600.00",,2023Q4,FUND-003,,,,"$1,459,200.00",,
+CrescentRidge Secondary Opportunities Fund I,Granite Family Office,,,"1,216,000",2024Q1,FUND-003,INV-102,"Mar 31, 2024","2,736,000",,,
+Crescent Ridge Secondary Opportunities I,Granite Family Office,2024-06-30,"2,918,400.00",,2024Q2,FUND-003,INV-102,,,"972,800.00",,
+CrescentRidge Secondary Opportunities Fund I,,2023-06-30,,"2,560,000.00",2023Q2,FUND-003,INV-103,,,,Summit County Retirement Plan,
+Crescent Ridge Secondary Opportunities I,,,,,2023Q3,,INV-103,09/30/2023,"$3,120,000.00",,Summit County Retirement Plan,
+Crescent Ridge Secondary Opps I,,2023/12/31,"3,360,000",,2023Q4,FUND-003,,,,"$1,920,000.00",Summit County Retirement Plan,
+CrescentRidge Secondary Opportunities Fund I,,,,"1,600,000",2024Q1,FUND-003,INV-103,"Mar 31, 2024","3,600,000.00",,Summit County Retirement Plan,
+Crescent Ridge Secondary Opportunities I,,2024-06-30,,,2024Q2,FUND-003,INV-103,,,"1,280,000.00",Summit County Retirement Plan,

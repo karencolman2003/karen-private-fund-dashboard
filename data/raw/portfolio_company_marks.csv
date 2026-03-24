@@ -1,0 +1,31 @@
+Fund Name,Company ID,Portfolio Company,Sector,Geography,Quarter End,Cost Basis,Fair Value,Revenue LTM,EBITDA LTM,fund,cost_basis,fair_value,company_name
+NorthBridge Capital Partners IV,CO-01-01,NovaMed Solutions,Healthcare,North America,2023-06-30,"8,000,000","8,160,000.00",,"$1,176,000.00",,,,
+,CO-01-01,NovaMed Solutions,Healthcare,North America,09/30/2023,,,"$6,080,000.00","1,276,800",NorthBridge Capital IV,"8,000,000.00",,
+North Bridge Capital Partners IV,CO-01-01,NovaMed Solutions,Healthcare,North America,2023/12/31,,"$9,600,000.00","6,560,000","1,377,600.00",,,,
+,CO-01-01,NovaMed Solutions,Healthcare,North America,"Mar 31, 2024",,,"7,040,000.00",,NorthBridge Capital Partners IV,"$8,000,000.00","10,320,000",
+NorthBridge Capital IV,CO-01-01,NovaMed Solutions,Healthcare,North America,2024-06-30,"8,000,000","11,040,000.00",,"$1,579,200.00",,,,
+NorthBridge Capital Partners IV,CO-01-04,,Enterprise SaaS,North America,2023-06-30,"9,350,000","9,537,000.00",,"$1,374,450.00",,,,Asterlane Software
+,CO-01-04,,Enterprise SaaS,North America,09/30/2023,,,"$7,106,000.00","1,492,260",NorthBridge Capital IV,"9,350,000.00",,Asterlane Software
+North Bridge Capital Partners IV,CO-01-04,,Enterprise SaaS,North America,2023/12/31,,"$11,220,000.00","7,667,000","1,610,070.00",,,,Asterlane Software
+,CO-01-04,,Enterprise SaaS,North America,"Mar 31, 2024",,,"8,228,000.00",,NorthBridge Capital Partners IV,"$9,350,000.00","12,061,500",Asterlane Software
+NorthBridge Capital IV,CO-01-04,,Enterprise SaaS,North America,2024-06-30,"9,350,000","12,903,000.00",,"$1,845,690.00",,,,Asterlane Software
+Summit Harbor Growth Equity II,CO-02-02,,Industrial Tech,North America,2023-06-30,"9,650,000","9,843,000.00",,"$1,486,100.00",,,,VectorGrid Systems
+,CO-02-02,,Industrial Tech,North America,09/30/2023,,,"$7,334,000.00","1,613,480",Summit Harbor Growth Eq. II,"9,650,000.00",,VectorGrid Systems
+SummitHarbor Growth Equity Fund II,CO-02-02,,Industrial Tech,North America,2023/12/31,,"$11,580,000.00","7,913,000","1,740,860.00",,,,VectorGrid Systems
+,CO-02-02,,Industrial Tech,North America,"Mar 31, 2024",,,"8,492,000.00",,Summit Harbor Growth Equity II,"$9,650,000.00","12,448,500",VectorGrid Systems
+Summit Harbor Growth Eq. II,CO-02-02,,Industrial Tech,North America,2024-06-30,"9,650,000","13,317,000.00",,"$1,995,620.00",,,,VectorGrid Systems
+Summit Harbor Growth Equity II,CO-02-05,Helio Renewables,Energy Transition,Global,2023-06-30,"11,000,000","11,220,000.00",,"$1,694,000.00",,,,
+,CO-02-05,Helio Renewables,Energy Transition,Global,09/30/2023,,,"$8,360,000.00","1,839,200",Summit Harbor Growth Eq. II,"11,000,000.00",,
+SummitHarbor Growth Equity Fund II,CO-02-05,Helio Renewables,Energy Transition,Global,2023/12/31,,"$13,200,000.00","9,020,000","1,984,400.00",,,,
+,CO-02-05,Helio Renewables,Energy Transition,Global,"Mar 31, 2024",,,"9,680,000.00",,Summit Harbor Growth Equity II,"$11,000,000.00","14,190,000",
+Summit Harbor Growth Eq. II,CO-02-05,Helio Renewables,Energy Transition,Global,2024-06-30,"11,000,000","15,180,000.00",,"$2,274,800.00",,,,
+Crescent Ridge Secondary Opportunities I,CO-03-03,BlueHarbor Payments,Fintech,Europe,2023-06-30,"11,300,000","11,526,000.00",,"$1,819,300.00",,,,
+,CO-03-03,BlueHarbor Payments,Fintech,Europe,09/30/2023,,,"$8,588,000.00","1,975,240",Crescent Ridge Secondary Opps I,"11,300,000.00",,
+CrescentRidge Secondary Opportunities Fund I,CO-03-03,BlueHarbor Payments,Fintech,Europe,2023/12/31,,"$13,560,000.00","9,266,000","2,131,180.00",,,,
+,CO-03-03,BlueHarbor Payments,Fintech,Europe,"Mar 31, 2024",,,"9,944,000.00",,Crescent Ridge Secondary Opportunities I,"$11,300,000.00","14,577,000",
+Crescent Ridge Secondary Opps I,CO-03-03,BlueHarbor Payments,Fintech,Europe,2024-06-30,"11,300,000","15,594,000.00",,"$2,443,060.00",,,,
+Crescent Ridge Secondary Opportunities I,CO-03-06,,Business Services,North America,2023-06-30,"12,650,000","12,903,000.00",,"$2,036,650.00",,,,Pinecrest Logistics
+,CO-03-06,,Business Services,North America,09/30/2023,,,"$9,614,000.00","2,211,220",Crescent Ridge Secondary Opps I,"12,650,000.00",,Pinecrest Logistics
+CrescentRidge Secondary Opportunities Fund I,CO-03-06,,Business Services,North America,2023/12/31,,"$15,180,000.00","10,373,000","2,385,790.00",,,,Pinecrest Logistics
+,CO-03-06,,Business Services,North America,"Mar 31, 2024",,,"11,132,000.00",,Crescent Ridge Secondary Opportunities I,"$12,650,000.00","16,318,500",Pinecrest Logistics
+Crescent Ridge Secondary Opps I,CO-03-06,,Business Services,North America,2024-06-30,"12,650,000","17,457,000.00",,"$2,734,930.00",,,,Pinecrest Logistics

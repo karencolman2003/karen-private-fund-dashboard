@@ -1,0 +1,12 @@
+{
+  "generated_files": [
+    "lp_cashflows_q_series.csv",
+    "lp_cashflows_supplement.json",
+    "nav_snapshots_messy.csv",
+    "portfolio_company_marks.csv",
+    "position_reports.json"
+  ],
+  "fund_count": 3,
+  "quarter_count": 5,
+  "investor_count": 4
+}
